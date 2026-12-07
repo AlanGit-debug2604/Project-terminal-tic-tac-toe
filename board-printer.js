@@ -24,4 +24,5 @@ export function printBoard(board) {
         - return false if there are still moves that can be made
 */
 export function checkIfNoMovesLeft(board) {
+    return board.every(row => row.every(square => square !== '_'));
 }
